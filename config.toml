@@ -25,7 +25,7 @@ dry_run = false
 
 [profiles]
 # Exact names of your ControlD profiles (case-sensitive).
-names = ["Tesla", "Kids", "Friends", "Adults"]
+names = ["FireOS", "Friends", "Home", "Kids - Day", "Kids - Night"]
 
 # =============================================================================
 # FOLDER DEFINITIONS
@@ -35,11 +35,12 @@ names = ["Tesla", "Kids", "Friends", "Adults"]
 # =============================================================================
 
 [folders]
-"Badware Hoster"         = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/badware-hoster-folder.json"
-"Most Abused TLDs"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-combined-folder.json"
-"No Safesearch Support"  = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/nosafesearch-folder.json"
-"Referral Allow" = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/referral-allow-folder.json"
-"META Tracker Allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/meta-tracker-allow-folder.json"
+"Badware Hoster"   = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/badware-hoster-folder.json"
+"Referral Allow"   = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/referral-allow-folder.json"
+"Spam IDNs"        = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-idns-folder.json"
+"Spam TLDs"        = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-folder.json"
+"Spam TLDs allow"  = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/spam-tlds-allow-folder.json"
+"No Safesearch Support"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/controld/nosafesearch-folder.json"
 
 # =============================================================================
 # PROFILE → FOLDER MAPPINGS
@@ -49,22 +50,40 @@ names = ["Tesla", "Kids", "Friends", "Adults"]
 # =============================================================================
 
 [profile_folders]
-Tesla   = ["Badware Hoster", "Most Abused TLDs"]
-Kids    = [
+FireOS = [
   "Badware Hoster",
-  "Most Abused TLDs",
-  "No Safesearch Support",
-  "Referral Allow"
+  "Referral Allow",
+  "Spam IDNs",
+  "Spam TLDs",
+  "Spam TLDs allow"
 ]
 Friends = [
   "Badware Hoster",
-  "Most Abused TLDs",
   "Referral Allow",
-  "META Tracker Allow"
+  "Spam IDNs",
+  "Spam TLDs",
+  "Spam TLDs allow"
 ]
-Adults  = [
+Home = [
   "Badware Hoster",
-  "Most Abused TLDs",
   "Referral Allow",
-  "META Tracker Allow"
+  "Spam IDNs",
+  "Spam TLDs",
+  "Spam TLDs allow"
+]
+"Kids - Day" = [
+  "Badware Hoster",
+  "Referral Allow",
+  "Spam IDNs",
+  "Spam TLDs",
+  "Spam TLDs allow",
+  "No Safesearch Support"
+]
+"Kids - Night" = [
+  "Badware Hoster",
+  "Referral Allow",
+  "Spam IDNs",
+  "Spam TLDs",
+  "Spam TLDs allow",
+  "No Safesearch Support"
 ]
